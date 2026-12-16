@@ -1,6 +1,10 @@
 {
-  "updated_at": "2026-12-15T16:12:13.862836+00:00",
+  "updated_at": "2026-12-16T09:57:09.020484+00:00",
   "errors": [
+    {
+      "ticker": "ABEV3",
+      "error": "Hist\u00f3rico insuficiente"
+    },
     {
       "ticker": "CCRO3",
       "error": "Hist\u00f3rico insuficiente"
